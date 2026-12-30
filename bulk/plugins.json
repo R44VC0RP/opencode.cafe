@@ -128,5 +128,15 @@
     "homepageUrl": "https://github.com/code-yeongyu/oh-my-opencode",
     "tags": ["agents", "lsp", "ast", "mcp", "claude-code", "orchestration"],
     "installation": "## Installation\n\nAdd to your OpenCode config:\n\n```bash\nmkdir -p ~/.config/opencode\n```\n\nIf `~/.config/opencode/opencode.json` exists, add `oh-my-opencode` to the plugin array. Otherwise create:\n\n```json\n{\n  \"plugin\": [\"oh-my-opencode\"]\n}\n```\n\nThen run:\n\n```bash\nopencode auth login\n```\n\nConfigure authentication for your preferred providers (Anthropic, Google, OpenAI)."
+  },
+  {
+    "productId": "opencode-swarmi",
+    "type": "plugin",
+    "displayName": "OpenCode Swarmi",
+    "description": "Ten specialist reviewer robots gate every change before git commit in OpenCode — core/full review gates, configurable reviewers and presets, with live TUI and Desktop status panels",
+    "repoUrl": "https://github.com/mxnr/opencode-swarmi",
+    "homepageUrl": "https://github.com/mxnr/opencode-swarmi",
+    "tags": ["code-review", "reviewers", "multi-agent", "git", "quality-gate", "tui", "desktop"],
+    "installation": "## Installation\n\nRequires OpenCode 2.7+.\n\n```bash\nopencode plugin add github:mxnr/opencode-swarmi\n```\n\nOne entry loads the server, TUI and Desktop GUI parts; restart OpenCode if it does not appear right away. Then run `/swarmi <task>` or call the `swarmi_review` tool on the current uncommitted diff."
   }
 ]
